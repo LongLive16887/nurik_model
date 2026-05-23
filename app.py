@@ -167,4 +167,4 @@ with gr.Blocks(title="Определение эмоций в речи", css=CSS)
 if __name__ == "__main__":
     # server_name="0.0.0.0" — Gradio биндится на все интерфейсы, что решает
     # проблему "localhost not accessible" на macOS с нестандартными сетевыми настройками
-    demo.launch(server_name="0.0.0.0", server_port=7860, share=False)
+    demo.launch(server_name="127.0.0.1", server_port=7860, share=False)
